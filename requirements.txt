@@ -1,0 +1,5 @@
+ipykernel
+dotenv
+langchain_groq
+langgraph
+gradio
