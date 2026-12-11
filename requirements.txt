@@ -3,3 +3,5 @@ dotenv
 langchain_groq
 langgraph
 gradio
+pytest
+ruff
